@@ -1,0 +1,200 @@
+[
+  {
+    "id": "W001",
+    "work": "Paul, Galatians",
+    "locator": "1:19",
+    "composition_ce": [
+      48,
+      58
+    ],
+    "carrier": {
+      "kind": "later_copies",
+      "date_ce": null,
+      "description": "Text transmitted in later copies; physical witness date not assessed."
+    },
+    "dependency_group": "paul",
+    "url": "https://www.biblegateway.com/passage/?search=Galatians+1%3A19&version=KJV",
+    "observation": "Paul identifies James as the Lord's brother.",
+    "limitation": "Kinship interpretation differs; no offspring or later pedigree.",
+    "track": "collateral_kinship",
+    "assessment": "textual_attestation",
+    "review": "passage_or_catalog_review"
+  },
+  {
+    "id": "W002",
+    "work": "Paul, 1 Corinthians",
+    "locator": "9:5",
+    "composition_ce": [
+      53,
+      57
+    ],
+    "carrier": {
+      "kind": "later_copies",
+      "date_ce": null,
+      "description": "Text transmitted in later copies; physical witness date not assessed."
+    },
+    "dependency_group": "paul",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+9%3A5&version=KJV",
+    "observation": "Paul refers to the right of the Lord's brothers to travel with wives.",
+    "limitation": "No wife or child of Jesus is identified; same author as Galatians.",
+    "track": "collateral_kinship",
+    "assessment": "textual_attestation",
+    "review": "passage_or_catalog_review"
+  },
+  {
+    "id": "W003",
+    "work": "Gospel of Mark",
+    "locator": "6:3",
+    "composition_ce": [
+      65,
+      75
+    ],
+    "carrier": {
+      "kind": "later_copies",
+      "date_ce": null,
+      "description": "Text transmitted in later copies; physical witness date not assessed."
+    },
+    "dependency_group": "synoptic",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+6%3A3&version=KJV",
+    "observation": "The narrative names four brothers and mentions sisters.",
+    "limitation": "Kinship terminology does not establish individual biological parentage.",
+    "track": "collateral_kinship",
+    "assessment": "textual_attestation",
+    "review": "passage_or_catalog_review"
+  },
+  {
+    "id": "W004",
+    "work": "Gospel of Luke",
+    "locator": "8:1–3",
+    "composition_ce": [
+      70,
+      100
+    ],
+    "carrier": {
+      "kind": "later_copies",
+      "date_ce": null,
+      "description": "Text transmitted in later copies; physical witness date not assessed."
+    },
+    "dependency_group": "synoptic",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+8%3A1-3&version=KJV",
+    "observation": "Magdalene is among the women associated with Jesus's ministry.",
+    "limitation": "No marriage or child identified; silence is not proof of impossibility.",
+    "track": "magdalene_role",
+    "assessment": "textual_attestation",
+    "review": "passage_or_catalog_review"
+  },
+  {
+    "id": "W005",
+    "work": "Josephus, Jewish Antiquities",
+    "locator": "20.200",
+    "composition_ce": [
+      93,
+      94
+    ],
+    "carrier": {
+      "kind": "later_copies",
+      "date_ce": null,
+      "description": "Text transmitted in later copies; physical witness date not assessed."
+    },
+    "dependency_group": "josephus",
+    "url": "https://adfonteslibrary.org/work-st-josephus-antiquities-20",
+    "observation": "The transmitted text identifies James in relation to Jesus called Christ.",
+    "limitation": "Authenticity of the wording has been debated; no later pedigree.",
+    "track": "collateral_kinship",
+    "assessment": "textual_attestation",
+    "review": "passage_or_catalog_review"
+  },
+  {
+    "id": "W006",
+    "work": "Gospel of John",
+    "locator": "20:11–18",
+    "composition_ce": [
+      90,
+      110
+    ],
+    "carrier": {
+      "kind": "later_copies",
+      "date_ce": null,
+      "description": "Text transmitted in later copies; physical witness date not assessed."
+    },
+    "dependency_group": "john",
+    "url": "https://www.biblegateway.com/passage/?search=John+20%3A11-18&version=KJV",
+    "observation": "Magdalene is portrayed as a resurrection witness.",
+    "limitation": "Religious narrative, not a record of parentage.",
+    "track": "magdalene_role",
+    "assessment": "textual_attestation",
+    "review": "passage_or_catalog_review"
+  },
+  {
+    "id": "W007",
+    "work": "Gospel of Mary",
+    "locator": "BG 8502, pp. 10, 17–19",
+    "composition_ce": [
+      100,
+      200
+    ],
+    "carrier": {
+      "kind": "physical_manuscript",
+      "date_ce": [
+        300,
+        499
+      ],
+      "description": "Coptic Berlin Codex 8502; earlier Greek fragments also survive."
+    },
+    "dependency_group": "gospel_mary",
+    "url": "https://www.nasscal.com/e-clavis-christian-apocrypha/gospel-of-mary/",
+    "observation": "Mary shares teachings and faces challenges from other disciples.",
+    "limitation": "Incomplete text; identification as Magdalene is customary, not explicit by epithet. No children identified.",
+    "track": "magdalene_role",
+    "assessment": "textual_attestation",
+    "review": "passage_or_catalog_review"
+  },
+  {
+    "id": "W008",
+    "work": "Hegesippus via Eusebius, Church History",
+    "locator": "3.19–20",
+    "composition_ce": [
+      150,
+      190
+    ],
+    "carrier": {
+      "kind": "preserving_work",
+      "date_ce": [
+        300,
+        325
+      ],
+      "description": "Eusebius preserves an earlier account; dates refer to preserving work, not a physical manuscript."
+    },
+    "dependency_group": "hegesippus",
+    "url": "https://www.newadvent.org/fathers/250103.htm",
+    "observation": "The account describes two grandsons of Jude, identified as Jesus's brother, under Domitian.",
+    "limitation": "Later mediated report; intervening parent unnamed here; no onward pedigree.",
+    "track": "reported_descendants",
+    "assessment": "textual_attestation",
+    "review": "passage_or_catalog_review"
+  },
+  {
+    "id": "W009",
+    "work": "Gospel of Philip",
+    "locator": "NHC II,3 59.6–11; 63.32–64.10",
+    "composition_ce": [
+      200,
+      300
+    ],
+    "carrier": {
+      "kind": "physical_manuscript",
+      "date_ce": [
+        300,
+        399
+      ],
+      "description": "Nag Hammadi Codex II; original composition and translation dates uncertain."
+    },
+    "dependency_group": "gospel_philip",
+    "url": "https://www.gospels.net/philip",
+    "observation": "Magdalene is characterized as a companion; damaged passage describes special affection and kissing.",
+    "limitation": "Later text with ritual context and lacunae; no demonstrated historical marriage or children.",
+    "track": "marriage_interpretation",
+    "assessment": "textual_attestation",
+    "review": "passage_or_catalog_review"
+  }
+]

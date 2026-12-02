@@ -21,3 +21,7 @@ Python 3.11+; no third-party runtime dependencies.
 The validator checks internal consistency, not historical truth. Sources are preliminary leads, not exhaustive literature reviews. Contributions should include precise citations, limitations, counterevidence and explicit unresolved gaps. No private pedigrees, personal DNA, or claims about living individuals without consent.
 
 Existing repository license retained.
+
+## R0.2 — Ancient witnesses
+
+See [ancient witness methodology](docs/ANCIENT_WITNESSES.md) and [registry](data/ancient_witnesses.json). Run `python -m phidesposyni.witnesses`.
