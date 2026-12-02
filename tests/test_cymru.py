@@ -53,7 +53,7 @@ class CymruTests(unittest.TestCase):
         self.assertTrue(validate(self.rows))
 
     def test_atlas(self):
-        page = render(*(read(n) for n in ("sources","claims","ancient_witnesses","relationship_graph","appalachia","founder")), self.rows)
+        page = render(*(read(n) for n in ("sources","claims","ancient_witnesses","relationship_graph","appalachia","founder")), self.rows, migrations=read("migrations"))
         self.assertIn('id="Y013"', page)
         self.assertIn('id="cymru"', page)
         self.assertIn("No founder-family connection established", page)

@@ -45,3 +45,7 @@ See [Welsh migration and archive research](docs/OPERATION_CYMRU.md). Run `python
 ## R0.7 — Documentary genealogy
 
 See [documentary review gate](docs/DOCUMENTARY_GENEALOGY.md). Run `python -m phidesposyni.genealogy`. The historical registry is empty; synthetic tests demonstrate the gate without asserting actual genealogy.
+
+## R0.8 — Migration atlas
+
+See [geographic schematic and evidence legend](docs/MIGRATION_ATLAS.md). Run `python -m phidesposyni.migrations` and rebuild the Atlas. Connections are independent illustrations, not a continuous genealogy or voyage.

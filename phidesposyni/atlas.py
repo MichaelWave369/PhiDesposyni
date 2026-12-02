@@ -10,6 +10,7 @@ from .witnesses import validate_witnesses
 from .graph import validate as validate_graph, audit
 from .appalachia import validate as validate_appalachia
 from .cymru import validate as validate_cymru
+from .migrations import validate as validate_migrations, svg as migration_svg
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -60,12 +61,16 @@ def founder_errors(note):
             return ["invalid founder branch"]
     return []
 
-def render(sources, claims, witnesses, graph, leads, founder, cymru):
+def render(sources, claims, witnesses, graph, leads, founder, cymru, *, migrations=None):
     errors = (validate_registry(sources, claims) + validate_witnesses(witnesses)
               + validate_graph(graph, claims, witnesses) + validate_appalachia(leads)
               + founder_errors(founder) + validate_cymru(cymru))
     if errors:
         raise ValueError("; ".join(errors))
+    if migrations is not None:
+        errors = validate_migrations(migrations, claims, leads, cymru)
+        if errors:
+            raise ValueError("; ".join(errors))
     nodes = {n["id"]: n for n in graph["nodes"]}
     edges = {e["id"]: e for e in graph["edges"]}
     reports = [audit(graph, claims, witnesses, r["id"]) for r in graph["routes"]]
@@ -93,23 +98,43 @@ def render(sources, claims, witnesses, graph, leads, founder, cymru):
     cymru_cards = [article(y["id"], y["title"], y["review"], para(y["institution"] + " · " + y["track"].replace("_", " ")) + para(y["locator"]) + para(y["observation"]) + para(y["limitation"]) + para("Next action: " + y["next_action"]) + para("No founder-family connection established") + link(y["url"], "Open Welsh research lead")) for y in cymru]
     family = para("Founder: " + founder["author"]) + para(founder["limitation"]) + "".join(
         '<article class="family"><h3>' + esc(b["surname"]) + '</h3>' + para(b["side"]) + para(b["oral_history"]) + '</article>' for b in founder["branches"])
+    migration_content = ""
+    if migrations is not None:
+        places = {p["id"]: p for p in migrations["places"]}
+        cards = []
+        for m in migrations["routes"]:
+            card = article(m["id"], m["title"], m["status"],
+                para(places[m["from"]]["label"] + " → " + places[m["to"]]["label"])
+                + para("Era: " + m["era"] + " · Date CE: " + date_text(m["date_ce"]))
+                + para(m["observation"]) + para(m["limitation"])
+                + f'<p>References: {refs(m["references"])}</p>')
+            cards.append(card.replace('class="record"', f'class="record migration-record" data-era="{esc(m["era"])}"', 1))
+        legend = '<p class="map-legend"><span class="legend-documented">Solid: documented movement</span> · <span class="legend-context">Dashed: historical context</span> · <span class="legend-hypothesis">Dotted: hypothesis</span></p>'
+        era = '<label id="migration-controls" hidden>Migration era <select id="migration-era"><option value="">All eras</option><option value="colonial">Colonial</option><option value="industrial">Industrial</option><option value="undated">Undated hypotheses</option></select></label>'
+        migration_content = section("migration","Interactive migration atlas",para("Approximate geographic anchors and independent connections, not actual itineraries or a continuous family tree.") + legend + era + migration_svg(migrations) + "".join(cards))
     counts = [("Ancient witnesses",len(witnesses)),("Claim ledger",len(claims)),("Research routes",len(reports)),("Archival leads",len(leads)),("Welsh leads",len(cymru))]
+    if migrations is not None:
+        counts.append(("Migration connections", len(migrations["routes"])))
     metrics = '<div class="metrics">' + "".join(f'<div><strong>{n}</strong><span>{esc(label)}</span></div>' for label,n in counts) + '</div>'
     all_statuses = sorted({c["status"] for c in claims} | {s["review"] for s in sources} | {w["assessment"] for w in witnesses} | {a["review"] for a in leads} | {y["review"] for y in cymru} | {"unresolved"})
+    if migrations is not None:
+        all_statuses = sorted(set(all_statuses) | {m["status"] for m in migrations["routes"]})
     options = '<option value="">All statuses</option>' + "".join(f'<option value="{esc(s)}">{esc(s.replace("_"," "))}</option>' for s in all_statuses)
     controls = '<div class="controls" hidden id="controls"><label>Search research records<input id="search" type="search" placeholder="Surname, region, source…"></label><label>Evidence status<select id="status">' + options + '</select></label><button type="button" id="reset">Reset</button><p id="result" role="status"></p></div>'
     nav = '<nav aria-label="Sections">' + "".join(f'<a href="#{i}">{esc(t)}</a>' for i,t in [("routes","Routes"),("claims","Claims"),("witnesses","Witness timeline"),("archives","Archives"),("sources","Sources"),("cymru","Welsh archives"),("founder","Operation Cymru")]) + '</nav>'
-    content = "".join([section("routes","Relationship explorer","".join(route_cards)),section("claims","Claim ledger","".join(claim_cards)),section("witnesses","Ancient witness timeline (composition dates)","".join(witness_cards)),section("archives","Operation Appalachia","".join(lead_cards)),section("sources","Source registry","".join(source_cards)),section("cymru","Operation Cymru · Welsh research leads","".join(cymru_cards)),section("founder","Operation Cymru · Founder’s family history",family)])
+    if migrations is not None:
+        nav = nav.replace('</nav>', '<a href="#migration">Migration atlas</a></nav>')
+    content = "".join([migration_content,section("routes","Relationship explorer","".join(route_cards)),section("claims","Claim ledger","".join(claim_cards)),section("witnesses","Ancient witness timeline (composition dates)","".join(witness_cards)),section("archives","Operation Appalachia","".join(lead_cards)),section("sources","Source registry","".join(source_cards)),section("cymru","Operation Cymru · Welsh research leads","".join(cymru_cards)),section("founder","Operation Cymru · Founder’s family history",family)])
     return ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             '<meta name="description" content="Open historical evidence atlas, not a verified sacred pedigree.">'
             '<title>Φ Desposyni Atlas</title><link rel="stylesheet" href="atlas.css"><script defer src="atlas.js"></script></head>'
-            '<body><header><p class="eyebrow">Φ369 Labs · R0.6</p><h1>Desposyni Atlas</h1><p>Ancient witnesses. Appalachian archives. Open evidence.</p>'
+            '<body><header><p class="eyebrow">Φ369 Labs · R0.8</p><h1>Desposyni Atlas</h1><p>Ancient witnesses. Appalachian archives. Open evidence.</p>'
             '<p class="notice">No continuous biological descent from Jesus or Mary Magdalene to Appalachia has been established. Connected research routes are not verified family trees.</p>'
             + nav + '</header><main>' + metrics + controls + content + '</main><footer>Truth above slop · <a href="https://github.com/MichaelWave369/PhiDesposyni">Open repository</a></footer></body></html>\n')
 
 def build(output):
     output = Path(output)
-    document = render(read("sources"), read("claims"), read("ancient_witnesses"), read("relationship_graph"), read("appalachia"), read("founder"), read("cymru"))
+    document = render(read("sources"), read("claims"), read("ancient_witnesses"), read("relationship_graph"), read("appalachia"), read("founder"), read("cymru"), migrations=read("migrations"))
     output.mkdir(parents=True, exist_ok=True)
     (output / "index.html").write_text(document, encoding="utf-8")
     for name in ("atlas.css", "atlas.js"):

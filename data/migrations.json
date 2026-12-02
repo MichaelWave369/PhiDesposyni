@@ -1,0 +1,204 @@
+{
+  "places": [
+    {
+      "id": "L001",
+      "label": "Levant (regional anchor)",
+      "lat": 31.8,
+      "lon": 35.2,
+      "precision": "illustrative_anchor"
+    },
+    {
+      "id": "L002",
+      "label": "France (regional anchor)",
+      "lat": 46.5,
+      "lon": 2.5,
+      "precision": "illustrative_anchor"
+    },
+    {
+      "id": "L003",
+      "label": "Wales (regional anchor)",
+      "lat": 52.3,
+      "lon": -3.7,
+      "precision": "illustrative_anchor"
+    },
+    {
+      "id": "L004",
+      "label": "Pennsylvania (regional anchor)",
+      "lat": 40.9,
+      "lon": -77.7,
+      "precision": "illustrative_anchor"
+    },
+    {
+      "id": "L005",
+      "label": "Virginia (regional anchor)",
+      "lat": 37.5,
+      "lon": -79,
+      "precision": "illustrative_anchor"
+    },
+    {
+      "id": "L006",
+      "label": "Cumberland Gap",
+      "lat": 36.6,
+      "lon": -83.7,
+      "precision": "illustrative_anchor"
+    },
+    {
+      "id": "L007",
+      "label": "Kentucky (regional anchor)",
+      "lat": 37.8,
+      "lon": -85.3,
+      "precision": "illustrative_anchor"
+    },
+    {
+      "id": "L008",
+      "label": "Recife",
+      "lat": -8.05,
+      "lon": -34.9,
+      "precision": "illustrative_anchor"
+    },
+    {
+      "id": "L009",
+      "label": "New Amsterdam (New York)",
+      "lat": 40.7,
+      "lon": -74,
+      "precision": "illustrative_anchor"
+    },
+    {
+      "id": "L010",
+      "label": "Ohio (regional anchor)",
+      "lat": 40.3,
+      "lon": -82.8,
+      "precision": "illustrative_anchor"
+    },
+    {
+      "id": "L011",
+      "label": "Appalachia (regional anchor)",
+      "lat": 37.2,
+      "lon": -82.5,
+      "precision": "illustrative_anchor"
+    }
+  ],
+  "routes": [
+    {
+      "id": "M001",
+      "title": "Welsh Tract colonial settlement",
+      "from": "L003",
+      "to": "L004",
+      "status": "historical_context",
+      "era": "colonial",
+      "date_ce": [
+        1684,
+        1694
+      ],
+      "references": [
+        "Y001",
+        "Y002"
+      ],
+      "observation": "The land indentures document Welsh Quaker land purchases in Pennsylvania; they are not a passenger itinerary.",
+      "limitation": "Dates refer to the indexed indentures; same underlying collection. No founder or onward Appalachian connection established.",
+      "individual_descent_established": false
+    },
+    {
+      "id": "M002",
+      "title": "Jewish refugees from Dutch Brazil",
+      "from": "L008",
+      "to": "L009",
+      "status": "documented_movement",
+      "era": "colonial",
+      "date_ce": [
+        1654,
+        1654
+      ],
+      "references": [
+        "A001"
+      ],
+      "observation": "The Library of Congress chronology describes Jewish refugees arriving in New Amsterdam from Dutch Brazil.",
+      "limitation": "Recife is an illustrative regional departure anchor; line is not a verified sailing route or individual itinerary.",
+      "individual_descent_established": false
+    },
+    {
+      "id": "M003",
+      "title": "Great Wagon Road corridor",
+      "from": "L004",
+      "to": "L005",
+      "status": "historical_context",
+      "era": "colonial",
+      "date_ce": [
+        1700,
+        1799
+      ],
+      "references": [
+        "A004"
+      ],
+      "observation": "The archival summary describes a southward colonial migration corridor.",
+      "limitation": "Regional endpoints and broad century are schematic; no individual itinerary established.",
+      "individual_descent_established": false
+    },
+    {
+      "id": "M004",
+      "title": "Wilderness Road and Cumberland Gap",
+      "from": "L006",
+      "to": "L007",
+      "status": "historical_context",
+      "era": "colonial",
+      "date_ce": [
+        1775,
+        1775
+      ],
+      "references": [
+        "A005",
+        "A006"
+      ],
+      "observation": "Cumberland Gap was incorporated into a major colonial settlement corridor; Indigenous trail use predates it.",
+      "limitation": "The date is a colonial route milestone, not the beginning of Indigenous travel; exact path and individual migration not represented.",
+      "individual_descent_established": false
+    },
+    {
+      "id": "M005",
+      "title": "Welsh industrial migration context",
+      "from": "L003",
+      "to": "L010",
+      "status": "historical_context",
+      "era": "industrial",
+      "date_ce": null,
+      "references": [
+        "Y003",
+        "Y004"
+      ],
+      "observation": "Sources describe Welsh coalfield migration and settlement in the United States, including Ohio.",
+      "limitation": "Date of a specific journey not assessed; representative regional endpoints only, not a founder-family itinerary.",
+      "individual_descent_established": false
+    },
+    {
+      "id": "M006",
+      "title": "Proposed Levant–Merovingian connection",
+      "from": "L001",
+      "to": "L002",
+      "status": "hypothesis",
+      "era": "undated",
+      "date_ce": null,
+      "references": [
+        "C003",
+        "C004"
+      ],
+      "observation": "A geographic research question derived from a proposed bloodline claim.",
+      "limitation": "No child, connecting pedigree or voyage established. France is a regional anchor, not evidence of travel.",
+      "individual_descent_established": false
+    },
+    {
+      "id": "M007",
+      "title": "Proposed European–Appalachian connection",
+      "from": "L002",
+      "to": "L011",
+      "status": "hypothesis",
+      "era": "undated",
+      "date_ce": null,
+      "references": [
+        "C009"
+      ],
+      "observation": "A geographic representation of the unresolved genealogical question.",
+      "limitation": "No documented continuous pedigree or specific migration is implied. Not a continuation of any other mapped movement.",
+      "individual_descent_established": false
+    }
+  ]
+}
