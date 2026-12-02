@@ -1,0 +1,90 @@
+[
+  {
+    "id": "C001",
+    "statement": "Early Christian literature reports grandchildren of Jude, described as a relative of Jesus.",
+    "status": "attested_in_source",
+    "support": [
+      "S001"
+    ],
+    "challenge": [],
+    "limitation": "Attests the report, not independent confirmation or a continuous modern pedigree."
+  },
+  {
+    "id": "C002",
+    "statement": "Jesus and Mary Magdalene were historically married.",
+    "status": "unverified",
+    "support": [
+      "S002"
+    ],
+    "challenge": [
+      "S003"
+    ],
+    "limitation": "Distinguish literary portrayal from historical event; seek independent early testimony."
+  },
+  {
+    "id": "C003",
+    "statement": "Jesus and Mary Magdalene had biological children.",
+    "status": "unverified",
+    "support": [],
+    "challenge": [
+      "S003"
+    ],
+    "limitation": "No authenticated parent-child record identified."
+  },
+  {
+    "id": "C004",
+    "statement": "A child of Jesus and Mary entered a Merovingian lineage.",
+    "status": "unverified",
+    "support": [],
+    "challenge": [],
+    "limitation": "Require independently authenticated records for each parent-child link."
+  },
+  {
+    "id": "C005",
+    "statement": "Henry Sinclair reached North America in 1398.",
+    "status": "disputed",
+    "support": [],
+    "challenge": [
+      "S007"
+    ],
+    "limitation": "Require independent contemporary evidence of the voyage."
+  },
+  {
+    "id": "C006",
+    "statement": "Huguenot refugees settled at Manakin Town in Virginia around 1700–1701.",
+    "status": "documented",
+    "support": [
+      "S005"
+    ],
+    "challenge": [],
+    "limitation": "Colonial settlement does not demonstrate a sacred genealogy."
+  },
+  {
+    "id": "C007",
+    "statement": "A published study proposes evidence of colonial Jewish ancestry in Appalachia.",
+    "status": "attested_in_source",
+    "support": [
+      "S004"
+    ],
+    "challenge": [],
+    "limitation": "Record the publication claim only; review sampling, reference populations and replication before evaluating ancestry."
+  },
+  {
+    "id": "C008",
+    "statement": "Melungeon genealogical DNA research includes a 2012 multi-ethnic population study.",
+    "status": "attested_in_source",
+    "support": [
+      "S006"
+    ],
+    "challenge": [],
+    "limitation": "Obtain full paper; avoid assigning ancestry to individuals or extrapolating from selected lines."
+  },
+  {
+    "id": "C009",
+    "statement": "An unbroken biological genealogy links Jesus or Mary Magdalene to Appalachian families.",
+    "status": "unverified",
+    "support": [],
+    "challenge": [],
+    "limitation": "No continuous pedigree or authenticated genetic reference identified; all intervening links require evidence."
+  }
+]

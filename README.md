@@ -1,0 +1,23 @@
+# Φ PhiDesposyni
+
+Open historical research into early Christian kinship, Magdalene traditions, European genealogies and Appalachian migration histories.
+
+**Research question:** Can independently verifiable evidence establish a continuous genealogical connection between Jesus of Nazareth or Mary Magdalene (or their extended families) and historical Appalachian populations?
+
+No such connection is established by this project. Literary depictions, biological descent, cultural transmission and population ancestry are separate hypotheses. No community or living individual is assigned a sacred pedigree or ranked by ancestry.
+
+## R0.1
+
+- [Research charter and nine divisions](docs/RESEARCH.md)
+- [Evidence methodology](docs/METHODOLOGY.md)
+- [Preliminary source registry](data/sources.json)
+- [Claim ledger](data/claims.json)
+
+Python 3.11+; no third-party runtime dependencies.
+
+    python -m phidesposyni
+    python -m unittest discover -s tests -v
+
+The validator checks internal consistency, not historical truth. Sources are preliminary leads, not exhaustive literature reviews. Contributions should include precise citations, limitations, counterevidence and explicit unresolved gaps. No private pedigrees, personal DNA, or claims about living individuals without consent.
+
+Existing repository license retained.
