@@ -41,3 +41,7 @@ Build the mobile-friendly static research atlas with `python -m phidesposyni.atl
 ## R0.6 — Operation Cymru
 
 See [Welsh migration and archive research](docs/OPERATION_CYMRU.md). Run `python -m phidesposyni.cymru --branch Rowe --track us_records`. Shared leads are not surname matches.
+
+## R0.7 — Documentary genealogy
+
+See [documentary review gate](docs/DOCUMENTARY_GENEALOGY.md). Run `python -m phidesposyni.genealogy`. The historical registry is empty; synthetic tests demonstrate the gate without asserting actual genealogy.
