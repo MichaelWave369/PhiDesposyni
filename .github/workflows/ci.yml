@@ -16,4 +16,5 @@ jobs:
       - run: python -m phidesposyni
       - run: python -m phidesposyni.witnesses
       - run: python -m phidesposyni.graph
+      - run: python -m phidesposyni.appalachia
       - run: python -m unittest discover -s tests -v
