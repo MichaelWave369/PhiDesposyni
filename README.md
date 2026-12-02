@@ -33,3 +33,7 @@ See [graph methodology](docs/RELATIONSHIP_GRAPH.md) and [graph registry](data/re
 ## R0.4 — Operation Appalachia
 
 See [acquisition protocol](docs/OPERATION_APPALACHIA.md) and [archival leads](data/appalachia.json). Run `python -m phidesposyni.appalachia --region Kentucky`.
+
+## R0.5 — Desposyni Atlas
+
+Build the mobile-friendly static research atlas with `python -m phidesposyni.atlas --output site`. See [Atlas guide](docs/ATLAS.md) and [Operation Cymru founder note](data/founder.json). The note is self-reported oral history, not verified genealogy.

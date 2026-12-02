@@ -1,0 +1,28 @@
+{
+  "author": "MichaelWave369",
+  "status": "self_reported_family_history",
+  "scope": "Public founder note; publication authorized by the founder in conversation.",
+  "branches": [
+    {
+      "side": "Paternal grandfather",
+      "surname": "Hughes",
+      "oral_history": "Family surname reported by founder."
+    },
+    {
+      "side": "Paternal grandmother",
+      "surname": "Rowe",
+      "oral_history": "Grandmother spoke of Welsh ancestry."
+    },
+    {
+      "side": "Maternal grandfather",
+      "surname": "Meek",
+      "oral_history": "Family surname reported by founder."
+    },
+    {
+      "side": "Maternal grandmother",
+      "surname": "Pack",
+      "oral_history": "Grandmother spoke of Welsh ancestry."
+    }
+  ],
+  "limitation": "These are founder-reported family traditions, not verified pedigrees or evidence of descent from any ancient individual. No personal dates, relative names, addresses or genetic records are included."
+}
