@@ -49,3 +49,7 @@ See [documentary review gate](docs/DOCUMENTARY_GENEALOGY.md). Run `python -m phi
 ## R0.8 — Migration atlas
 
 See [geographic schematic and evidence legend](docs/MIGRATION_ATLAS.md). Run `python -m phidesposyni.migrations` and rebuild the Atlas. Connections are independent illustrations, not a continuous genealogy or voyage.
+
+## R0.9 — Historical record preservation
+
+See [acquisition protocol](docs/RECORD_ACQUISITION.md) and [specimen manifest](data/acquisitions.json). Run `python -m phidesposyni.acquisitions` to verify the two preserved excerpt files. Original images remain unacquired.
