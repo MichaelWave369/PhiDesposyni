@@ -1,0 +1,65 @@
+[
+  {
+    "id": "S001",
+    "title": "Eusebius, Church History III.19–20 (Hegesippus tradition)",
+    "kind": "ancient_text",
+    "url": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers%3A_Series_II/Volume_I/Church_History_of_Eusebius/Book_III/Chapter_20",
+    "locator": "III.20",
+    "limitation": "Later transmission of an earlier account; not a contemporary civil record.",
+    "review": "preliminary"
+  },
+  {
+    "id": "S002",
+    "title": "Karen L. King, The Place of the Gospel of Philip in the Context of Early Christian Claims about Jesus' Marital Status (2013)",
+    "kind": "scholarship",
+    "url": "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/place-of-the-gospel-of-philip-in-the-context-of-early-christian-claims-about-jesus-marital-status/AA5CB7DE9935CDEE5F7E06F7AAAFF2D7",
+    "locator": "Abstract",
+    "limitation": "Interpretation of a later religious text, not independent first-century proof.",
+    "review": "preliminary"
+  },
+  {
+    "id": "S003",
+    "title": "Harvard Center for the Study of World Religions, Mary Magdalene in the Twenty-First Century (2025)",
+    "kind": "scholarship",
+    "url": "https://cswr.hds.harvard.edu/news/2025/05/26/mary-magdalene-twenty-first-century",
+    "locator": "Discussion of historical evidence",
+    "limitation": "Modern analysis; absence of historical evidence does not establish impossibility.",
+    "review": "preliminary"
+  },
+  {
+    "id": "S004",
+    "title": "DNA Evidence for a Colonial Jewish Settlement in Appalachia, Ethnic Studies Review 42(1), 95 (2019)",
+    "kind": "scholarship",
+    "url": "https://online.ucpress.edu/esr/article-abstract/42/1/95/34249/DNA-Evidence-for-a-Colonial-Jewish-Settlement-in",
+    "locator": "Abstract / bibliographic record",
+    "limitation": "Full methods and replication not assessed; population affinity cannot identify a particular ancient ancestor.",
+    "review": "preliminary"
+  },
+  {
+    "id": "S005",
+    "title": "Library of Virginia, Random Reference: Riot in the Church! (2021)",
+    "kind": "archive_guide",
+    "url": "https://uncommonwealth.lva.virginia.gov/blog/2021/09/15/riot-in-the-church/",
+    "locator": "Manakin Town and Colonial Papers",
+    "limitation": "Documents colonial refugee settlement, not ancient descent.",
+    "review": "preliminary"
+  },
+  {
+    "id": "S006",
+    "title": "Melungeon Core DNA project, background",
+    "kind": "project_report",
+    "url": "https://www.familytreedna.com/groups/coremelungeon/about/background",
+    "locator": "2012 paper reference",
+    "limitation": "Project description; full study not assessed; sampled lineages cannot represent every community member.",
+    "review": "preliminary"
+  },
+  {
+    "id": "S007",
+    "title": "Discovery UK, Henry Sinclair: The Scottish Earl Who Discovered America?",
+    "kind": "secondary",
+    "url": "https://www.discoveryuk.com/mysteries/henry-sinclair-the-scottish-earl-who-discovered-america/",
+    "locator": "Historical evidence assessment",
+    "limitation": "Secondary overview; primary Zeno material still requires review.",
+    "review": "preliminary"
+  }
+]
