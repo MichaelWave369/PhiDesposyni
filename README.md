@@ -25,3 +25,7 @@ Existing repository license retained.
 ## R0.2 — Ancient witnesses
 
 See [ancient witness methodology](docs/ANCIENT_WITNESSES.md) and [registry](data/ancient_witnesses.json). Run `python -m phidesposyni.witnesses`.
+
+## R0.3 — Relationship graph
+
+See [graph methodology](docs/RELATIONSHIP_GRAPH.md) and [graph registry](data/relationship_graph.json). Run `python -m phidesposyni.graph` or `python -m phidesposyni.graph --route R003` to inspect evidence gaps.

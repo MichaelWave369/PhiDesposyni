@@ -1,0 +1,228 @@
+{
+  "nodes": [
+    {
+      "id": "N001",
+      "label": "Jesus of Nazareth",
+      "kind": "historical_person"
+    },
+    {
+      "id": "N002",
+      "label": "Mary Magdalene",
+      "kind": "historical_person"
+    },
+    {
+      "id": "N003",
+      "label": "James, identified as Jesus's brother",
+      "kind": "reported_person"
+    },
+    {
+      "id": "N004",
+      "label": "Jude, identified as Jesus's brother",
+      "kind": "reported_person"
+    },
+    {
+      "id": "N005",
+      "label": "Two reported grandsons of Jude (collective)",
+      "kind": "reported_group"
+    },
+    {
+      "id": "N006",
+      "label": "Hypothetical child of Jesus and Mary",
+      "kind": "hypothetical_person"
+    },
+    {
+      "id": "N007",
+      "label": "Merovingian dynasty (proposed connection)",
+      "kind": "historical_group"
+    },
+    {
+      "id": "N008",
+      "label": "Historical Appalachian communities (research scope)",
+      "kind": "historical_group"
+    },
+    {
+      "id": "N009",
+      "label": "Huguenot refugees at Manakin Town",
+      "kind": "historical_group"
+    },
+    {
+      "id": "N010",
+      "label": "Manakin Town settlement",
+      "kind": "historical_event"
+    }
+  ],
+  "edges": [
+    {
+      "id": "E001",
+      "source": "N001",
+      "target": "N003",
+      "relation": "reported_kinship",
+      "status": "attested",
+      "references": [
+        "W001",
+        "W003",
+        "W005"
+      ],
+      "limitation": "Kinship wording does not specify a verified biological relationship."
+    },
+    {
+      "id": "E002",
+      "source": "N001",
+      "target": "N004",
+      "relation": "reported_kinship",
+      "status": "attested",
+      "references": [
+        "W003",
+        "W008"
+      ],
+      "limitation": "Not an established biological parent-child edge."
+    },
+    {
+      "id": "E003",
+      "source": "N004",
+      "target": "N005",
+      "relation": "reported_descendants",
+      "status": "attested",
+      "references": [
+        "W008",
+        "C001"
+      ],
+      "limitation": "Collective report of grandchildren; no individual pedigree or intermediate parent supplied."
+    },
+    {
+      "id": "E004",
+      "source": "N001",
+      "target": "N002",
+      "relation": "association",
+      "status": "attested",
+      "references": [
+        "W004",
+        "W006",
+        "W009"
+      ],
+      "limitation": "Association does not imply marriage or offspring."
+    },
+    {
+      "id": "E005",
+      "source": "N001",
+      "target": "N006",
+      "relation": "biological_parent",
+      "status": "hypothesis",
+      "references": [
+        "C003"
+      ],
+      "limitation": "No authenticated record of child or parentage."
+    },
+    {
+      "id": "E006",
+      "source": "N002",
+      "target": "N006",
+      "relation": "biological_parent",
+      "status": "hypothesis",
+      "references": [
+        "C003"
+      ],
+      "limitation": "No authenticated record of child or parentage."
+    },
+    {
+      "id": "E007",
+      "source": "N006",
+      "target": "N007",
+      "relation": "genealogical_gap",
+      "status": "unresolved",
+      "references": [
+        "C004"
+      ],
+      "limitation": "No continuous genealogy; unidentified generations."
+    },
+    {
+      "id": "E008",
+      "source": "N007",
+      "target": "N008",
+      "relation": "genealogical_gap",
+      "status": "unresolved",
+      "references": [
+        "C009"
+      ],
+      "limitation": "No documented dynasty-to-Appalachia pedigree."
+    },
+    {
+      "id": "E009",
+      "source": "N005",
+      "target": "N008",
+      "relation": "genealogical_gap",
+      "status": "unresolved",
+      "references": [
+        "C009"
+      ],
+      "limitation": "No documented collateral chain to Appalachia."
+    },
+    {
+      "id": "E010",
+      "source": "N009",
+      "target": "N010",
+      "relation": "participation",
+      "status": "documented",
+      "references": [
+        "C006"
+      ],
+      "limitation": "Evidence of a colonial settlement only, not sacred descent."
+    },
+    {
+      "id": "E011",
+      "source": "N010",
+      "target": "N008",
+      "relation": "research_question",
+      "status": "hypothesis",
+      "references": [
+        "C009"
+      ],
+      "limitation": "Migration investigation only; does not identify particular migrants or kinship."
+    }
+  ],
+  "routes": [
+    {
+      "id": "R001",
+      "label": "Direct descent from Jesus (proposed)",
+      "start": "N001",
+      "end": "N008",
+      "edges": [
+        "E005",
+        "E007",
+        "E008"
+      ]
+    },
+    {
+      "id": "R002",
+      "label": "Direct descent from Mary Magdalene (proposed)",
+      "start": "N002",
+      "end": "N008",
+      "edges": [
+        "E006",
+        "E007",
+        "E008"
+      ]
+    },
+    {
+      "id": "R003",
+      "label": "Collateral Jude tradition (proposed)",
+      "start": "N001",
+      "end": "N008",
+      "edges": [
+        "E002",
+        "E003",
+        "E009"
+      ]
+    },
+    {
+      "id": "R004",
+      "label": "Colonial migration context (not genealogy)",
+      "start": "N009",
+      "end": "N008",
+      "edges": [
+        "E010",
+        "E011"
+      ]
+    }
+  ]
+}
