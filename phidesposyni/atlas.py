@@ -9,6 +9,7 @@ from .__main__ import validate as validate_registry
 from .witnesses import validate_witnesses
 from .graph import validate as validate_graph, audit
 from .appalachia import validate as validate_appalachia
+from .cymru import validate as validate_cymru
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -59,10 +60,10 @@ def founder_errors(note):
             return ["invalid founder branch"]
     return []
 
-def render(sources, claims, witnesses, graph, leads, founder):
+def render(sources, claims, witnesses, graph, leads, founder, cymru):
     errors = (validate_registry(sources, claims) + validate_witnesses(witnesses)
               + validate_graph(graph, claims, witnesses) + validate_appalachia(leads)
-              + founder_errors(founder))
+              + founder_errors(founder) + validate_cymru(cymru))
     if errors:
         raise ValueError("; ".join(errors))
     nodes = {n["id"]: n for n in graph["nodes"]}
@@ -89,25 +90,26 @@ def render(sources, claims, witnesses, graph, leads, founder):
                    + para("Event or coverage CE: " + date_text(a["event_ce"])) + para(a["locator"]) + para(a["observation"])
                    + para(a["limitation"]) + para("Next action: " + a["next_action"]) + para("Primary record: not acquired")
                    + link(a["url"], "Open archival lead")) for a in leads]
+    cymru_cards = [article(y["id"], y["title"], y["review"], para(y["institution"] + " · " + y["track"].replace("_", " ")) + para(y["locator"]) + para(y["observation"]) + para(y["limitation"]) + para("Next action: " + y["next_action"]) + para("No founder-family connection established") + link(y["url"], "Open Welsh research lead")) for y in cymru]
     family = para("Founder: " + founder["author"]) + para(founder["limitation"]) + "".join(
         '<article class="family"><h3>' + esc(b["surname"]) + '</h3>' + para(b["side"]) + para(b["oral_history"]) + '</article>' for b in founder["branches"])
-    counts = [("Ancient witnesses",len(witnesses)),("Claim ledger",len(claims)),("Research routes",len(reports)),("Archival leads",len(leads))]
+    counts = [("Ancient witnesses",len(witnesses)),("Claim ledger",len(claims)),("Research routes",len(reports)),("Archival leads",len(leads)),("Welsh leads",len(cymru))]
     metrics = '<div class="metrics">' + "".join(f'<div><strong>{n}</strong><span>{esc(label)}</span></div>' for label,n in counts) + '</div>'
-    all_statuses = sorted({c["status"] for c in claims} | {s["review"] for s in sources} | {w["assessment"] for w in witnesses} | {a["review"] for a in leads} | {"unresolved"})
+    all_statuses = sorted({c["status"] for c in claims} | {s["review"] for s in sources} | {w["assessment"] for w in witnesses} | {a["review"] for a in leads} | {y["review"] for y in cymru} | {"unresolved"})
     options = '<option value="">All statuses</option>' + "".join(f'<option value="{esc(s)}">{esc(s.replace("_"," "))}</option>' for s in all_statuses)
     controls = '<div class="controls" hidden id="controls"><label>Search research records<input id="search" type="search" placeholder="Surname, region, source…"></label><label>Evidence status<select id="status">' + options + '</select></label><button type="button" id="reset">Reset</button><p id="result" role="status"></p></div>'
-    nav = '<nav aria-label="Sections">' + "".join(f'<a href="#{i}">{esc(t)}</a>' for i,t in [("routes","Routes"),("claims","Claims"),("witnesses","Witness timeline"),("archives","Archives"),("sources","Sources"),("founder","Operation Cymru")]) + '</nav>'
-    content = "".join([section("routes","Relationship explorer","".join(route_cards)),section("claims","Claim ledger","".join(claim_cards)),section("witnesses","Ancient witness timeline (composition dates)","".join(witness_cards)),section("archives","Operation Appalachia","".join(lead_cards)),section("sources","Source registry","".join(source_cards)),section("founder","Operation Cymru · Founder’s family history",family)])
+    nav = '<nav aria-label="Sections">' + "".join(f'<a href="#{i}">{esc(t)}</a>' for i,t in [("routes","Routes"),("claims","Claims"),("witnesses","Witness timeline"),("archives","Archives"),("sources","Sources"),("cymru","Welsh archives"),("founder","Operation Cymru")]) + '</nav>'
+    content = "".join([section("routes","Relationship explorer","".join(route_cards)),section("claims","Claim ledger","".join(claim_cards)),section("witnesses","Ancient witness timeline (composition dates)","".join(witness_cards)),section("archives","Operation Appalachia","".join(lead_cards)),section("sources","Source registry","".join(source_cards)),section("cymru","Operation Cymru · Welsh research leads","".join(cymru_cards)),section("founder","Operation Cymru · Founder’s family history",family)])
     return ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             '<meta name="description" content="Open historical evidence atlas, not a verified sacred pedigree.">'
             '<title>Φ Desposyni Atlas</title><link rel="stylesheet" href="atlas.css"><script defer src="atlas.js"></script></head>'
-            '<body><header><p class="eyebrow">Φ369 Labs · R0.5</p><h1>Desposyni Atlas</h1><p>Ancient witnesses. Appalachian archives. Open evidence.</p>'
+            '<body><header><p class="eyebrow">Φ369 Labs · R0.6</p><h1>Desposyni Atlas</h1><p>Ancient witnesses. Appalachian archives. Open evidence.</p>'
             '<p class="notice">No continuous biological descent from Jesus or Mary Magdalene to Appalachia has been established. Connected research routes are not verified family trees.</p>'
             + nav + '</header><main>' + metrics + controls + content + '</main><footer>Truth above slop · <a href="https://github.com/MichaelWave369/PhiDesposyni">Open repository</a></footer></body></html>\n')
 
 def build(output):
     output = Path(output)
-    document = render(read("sources"), read("claims"), read("ancient_witnesses"), read("relationship_graph"), read("appalachia"), read("founder"))
+    document = render(read("sources"), read("claims"), read("ancient_witnesses"), read("relationship_graph"), read("appalachia"), read("founder"), read("cymru"))
     output.mkdir(parents=True, exist_ok=True)
     (output / "index.html").write_text(document, encoding="utf-8")
     for name in ("atlas.css", "atlas.js"):

@@ -15,7 +15,8 @@ class Inspector(HTMLParser):
 
 class AtlasTests(unittest.TestCase):
     def setUp(self):
-        self.args = [read(n) for n in ("sources","claims","ancient_witnesses","relationship_graph","appalachia","founder")]
+        self.founder = read("founder")
+        self.args = [read(n) for n in ("sources","claims","ancient_witnesses","relationship_graph","appalachia")] + [self.founder, read("cymru")]
     def test_build(self):
         with tempfile.TemporaryDirectory() as d:
             build(d)
@@ -33,8 +34,10 @@ class AtlasTests(unittest.TestCase):
         self.assertIn("not verified pedigrees", page)
         self.assertNotIn("N011", page)
     def test_privacy_field_rejected(self):
-        self.args[-1]["address"] = "synthetic"
-        self.assertTrue(founder_errors(self.args[-1]))
+        self.founder["address"] = "synthetic"
+        self.assertTrue(founder_errors(self.founder))
+        with self.assertRaisesRegex(ValueError, "unexpected founder fields"):
+            render(*self.args)
     def test_no_descent_claim(self):
         page = render(*self.args)
         self.assertEqual(page.count("Biological descent not established"), 4)
