@@ -1,0 +1,34 @@
+[
+  {
+    "id": "Q001",
+    "title": "Eusebius, Church History III.20.1 — opening excerpt",
+    "reference": "W008",
+    "url": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers%3A_Series_II/Volume_I/Church_History_of_Eusebius/Book_III/Chapter_20",
+    "locator": "Book III, chapter XX, paragraph 1 (opening clause)",
+    "kind": "historical_translation_excerpt",
+    "edition": "Arthur Cushman McGiffert, NPNF Series II vol. I (1890)",
+    "rights": "Public-domain 1890 English translation in the United States; excerpt of underlying text only, not website editorial material.",
+    "path": "Q001.txt",
+    "size": 77,
+    "sha256": "0da8e83c44e58325533aa89f052f284a318639d3d96e88cd5efffcc8cec01d62",
+    "capture": "Manual excerpt transcription from displayed web text; UTF-8 LF, no quotation marks or footnotes.",
+    "limitation": "Translation excerpt, not original Greek manuscript or independent proof of reported kinship.",
+    "review": "transcription_only"
+  },
+  {
+    "id": "Q002",
+    "title": "National Archives — missing 1790 census schedules",
+    "reference": "A007",
+    "url": "https://www.archives.gov/research/census/1790",
+    "locator": "Are some 1790 census records missing? (sentence following Yes.)",
+    "kind": "archival_guidance_excerpt",
+    "edition": "US National Archives public research guidance",
+    "rights": "Short excerpt of US federal agency guidance.",
+    "path": "Q002.txt",
+    "size": 93,
+    "sha256": "6db03535b6a743bc707dfe8397bfbc27a9e1e562a6e70160851a80a8d67fc6cf",
+    "capture": "Manual excerpt transcription from displayed web text; whitespace normalized to ASCII spaces, UTF-8 LF.",
+    "limitation": "Modern archival guidance, not an original 1790 census record; no individual identity or kinship supplied.",
+    "review": "transcription_only"
+  }
+]
