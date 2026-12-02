@@ -15,7 +15,7 @@ class Inspector(HTMLParser):
 
 class AtlasTests(unittest.TestCase):
     def setUp(self):
-        self.args = [read(n) for n in ("sources","claims","ancient_witnesses","relationship_graph","appalachia","founder")]
+        self.args = [read(n) for n in ("sources","claims","ancient_witnesses","relationship_graph","appalachia","founder","cymru")]
     def test_build(self):
         with tempfile.TemporaryDirectory() as d:
             build(d)

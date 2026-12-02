@@ -37,3 +37,7 @@ See [acquisition protocol](docs/OPERATION_APPALACHIA.md) and [archival leads](da
 ## R0.5 — Desposyni Atlas
 
 Build the mobile-friendly static research atlas with `python -m phidesposyni.atlas --output site`. See [Atlas guide](docs/ATLAS.md) and [Operation Cymru founder note](data/founder.json). The note is self-reported oral history, not verified genealogy.
+
+## R0.6 — Operation Cymru
+
+See [Welsh migration and archive research](docs/OPERATION_CYMRU.md). Run `python -m phidesposyni.cymru --branch Rowe --track us_records`. Shared leads are not surname matches.
