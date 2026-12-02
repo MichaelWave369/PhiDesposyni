@@ -1,0 +1,296 @@
+[
+  {
+    "id": "A001",
+    "kind": "migration_context",
+    "institution": "Library of Congress",
+    "title": "Jewish refugees from Dutch Brazil",
+    "locator": "1654 timeline",
+    "url": "https://www.loc.gov/exhibits/haventohome/timeline/haven-timeline_0.html",
+    "regions": [
+      "New Amsterdam",
+      "Recife"
+    ],
+    "event_ce": [
+      1654,
+      1654
+    ],
+    "observation": "Library chronology describes refugees arriving in New Amsterdam.",
+    "limitation": "No documented onward link to Appalachia or ancient named individuals.",
+    "next_action": "Locate passenger and congregation records; distinguish New Amsterdam arrivals from later migrations.",
+    "review": "public_summary",
+    "acquisition": "not_acquired",
+    "individual_parentage_established": false
+  },
+  {
+    "id": "A002",
+    "kind": "archive_lead",
+    "institution": "Library of Virginia",
+    "title": "Huguenot arrivals",
+    "locator": "C.O. 5/1312, survey report 381, reel 37",
+    "url": "https://old.lva.virginia.gov/public/guides/rn16_biographical.htm",
+    "regions": [
+      "Virginia",
+      "Manakin Town"
+    ],
+    "event_ce": [
+      1700,
+      1700
+    ],
+    "observation": "Finding aid identifies a list of 205 Huguenot arrivals.",
+    "limitation": "Catalog reference only; individual records and identities not examined.",
+    "next_action": "Acquire the referenced list; transcribe entries with page references.",
+    "review": "finding_aid",
+    "acquisition": "not_acquired",
+    "individual_parentage_established": false
+  },
+  {
+    "id": "A003",
+    "kind": "migration_context",
+    "institution": "Library of Virginia",
+    "title": "Manakin settlement",
+    "locator": "Benjamin de Joux biography; King William Parish",
+    "url": "https://www.lva.virginia.gov/collections/dvb/bio/de-joux-benjamin",
+    "regions": [
+      "Virginia",
+      "Manakin Town"
+    ],
+    "event_ce": [
+      1700,
+      1700
+    ],
+    "observation": "Archival biography describes establishment of King William Parish in December 1700.",
+    "limitation": "No connection to medieval sacred genealogies.",
+    "next_action": "Locate parish and colonial papers; compare dates and named individuals.",
+    "review": "public_summary",
+    "acquisition": "not_acquired",
+    "individual_parentage_established": false
+  },
+  {
+    "id": "A004",
+    "kind": "migration_context",
+    "institution": "National Park Service",
+    "title": "Great Wagon Road",
+    "locator": "Other Resources; Scots-Irish migration discussion",
+    "url": "https://www.nps.gov/cowp/learn/education/otherresources.htm",
+    "regions": [
+      "Pennsylvania",
+      "Virginia",
+      "Southern colonies"
+    ],
+    "event_ce": [
+      1700,
+      1799
+    ],
+    "observation": "NPS describes a southward migration corridor used by Scots-Irish settlers.",
+    "limitation": "Broad route, not a passenger list or individual pedigree.",
+    "next_action": "Find land, church and tax records in successive jurisdictions.",
+    "review": "public_summary",
+    "acquisition": "not_acquired",
+    "individual_parentage_established": false
+  },
+  {
+    "id": "A005",
+    "kind": "migration_context",
+    "institution": "National Park Service",
+    "title": "Wilderness Road",
+    "locator": "Cumberland Gap history; 1775 trail",
+    "url": "https://www.nps.gov/cuga/learn/historyculture/cumberland-gap.htm",
+    "regions": [
+      "Kentucky",
+      "Tennessee",
+      "Virginia",
+      "Cumberland Gap"
+    ],
+    "event_ce": [
+      1775,
+      1775
+    ],
+    "observation": "NPS describes the opening of a colonial settlement route in 1775.",
+    "limitation": "Indigenous use predates colonial expansion; corridor alone proves no individual migration.",
+    "next_action": "Compare settlement records, survey plats and historical jurisdictions.",
+    "review": "public_summary",
+    "acquisition": "not_acquired",
+    "individual_parentage_established": false
+  },
+  {
+    "id": "A006",
+    "kind": "migration_context",
+    "institution": "National Park Service",
+    "title": "Warriors' Path",
+    "locator": "History of the trail",
+    "url": "https://www.nps.gov/cuga/learn/historyculture/warriors-path.htm",
+    "regions": [
+      "Cumberland Gap",
+      "Kentucky",
+      "Tennessee",
+      "Virginia"
+    ],
+    "event_ce": null,
+    "observation": "NPS describes Indigenous trail use and later incorporation into Wilderness Road.",
+    "limitation": "Does not establish tribal identity or ancestry of any settler.",
+    "next_action": "Consult Indigenous-authored histories and tribal historical offices before further interpretation.",
+    "review": "public_summary",
+    "acquisition": "not_acquired",
+    "individual_parentage_established": false
+  },
+  {
+    "id": "A007",
+    "kind": "record_gap",
+    "institution": "National Archives",
+    "title": "Missing 1790 census schedules",
+    "locator": "1790 Census Records; missing schedules and Virginia substitute",
+    "url": "https://www.archives.gov/research/census/1790",
+    "regions": [
+      "Kentucky",
+      "Tennessee",
+      "Virginia"
+    ],
+    "event_ce": [
+      1790,
+      1790
+    ],
+    "observation": "NARA lists these jurisdictions among those without surviving schedules.",
+    "limitation": "A reconstructed census is not the missing federal original; absence is not evidence of concealment.",
+    "next_action": "Search substitute state enumerations, tax lists and other independently dated records.",
+    "review": "public_summary",
+    "acquisition": "not_acquired",
+    "individual_parentage_established": false
+  },
+  {
+    "id": "A008",
+    "kind": "archive_lead",
+    "institution": "Library of Virginia",
+    "title": "Personal property tax records",
+    "locator": "Collection guide; county and independent city holdings",
+    "url": "https://lva-virginia.libguides.com/personal-property-tax",
+    "regions": [
+      "Virginia"
+    ],
+    "event_ce": [
+      1782,
+      1930
+    ],
+    "observation": "Guide describes personal property tax holdings beginning in 1782.",
+    "limitation": "Coverage varies; tax entries do not necessarily identify parent-child relationships.",
+    "next_action": "Select county and year; acquire images and record exact roll/page.",
+    "review": "finding_aid",
+    "acquisition": "not_acquired",
+    "individual_parentage_established": false
+  },
+  {
+    "id": "A009",
+    "kind": "archive_lead",
+    "institution": "Kentucky Department for Libraries and Archives",
+    "title": "Kentucky county research guides",
+    "locator": "Research Guides; genealogy and land records",
+    "url": "https://kdla.ky.gov/Archives-and-Reference/Pages/Research-Guides.aspx",
+    "regions": [
+      "Kentucky"
+    ],
+    "event_ce": null,
+    "observation": "Guide identifies wills, deeds, court records and vital records.",
+    "limitation": "Finding aid, not individual records; county coverage differs.",
+    "next_action": "Confirm jurisdiction and date, then retrieve relevant historical records.",
+    "review": "finding_aid",
+    "acquisition": "not_acquired",
+    "individual_parentage_established": false
+  },
+  {
+    "id": "A010",
+    "kind": "archive_lead",
+    "institution": "Kentucky Secretary of State",
+    "title": "Kentucky tax lists",
+    "locator": "Early Kentucky tax lists, 1792–1840",
+    "url": "https://www.sos.ky.gov/land/resources/legislation/Pages/Tax-Lists.aspx",
+    "regions": [
+      "Kentucky"
+    ],
+    "event_ce": [
+      1792,
+      1840
+    ],
+    "observation": "State guide explains tax list research and changing legislation.",
+    "limitation": "Tax status is not a reliable ancestry or kinship proxy.",
+    "next_action": "Review year-specific tax law and match entries with deeds or probate.",
+    "review": "finding_aid",
+    "acquisition": "not_acquired",
+    "individual_parentage_established": false
+  },
+  {
+    "id": "A011",
+    "kind": "archive_lead",
+    "institution": "Tennessee State Library and Archives",
+    "title": "Hancock County resources",
+    "locator": "County genealogical fact sheet",
+    "url": "https://sharetngov.tnsosfiles.com.s3.amazonaws.com/tsla/history/county/facthancock.htm",
+    "regions": [
+      "Tennessee",
+      "Hancock County"
+    ],
+    "event_ce": null,
+    "observation": "Catalog lists Vardy histories and marriage record compilations.",
+    "limitation": "Compiled records require comparison with originals where available.",
+    "next_action": "Check earliest record holdings and predecessor counties.",
+    "review": "finding_aid",
+    "acquisition": "not_acquired",
+    "individual_parentage_established": false
+  },
+  {
+    "id": "A012",
+    "kind": "archive_lead",
+    "institution": "Tennessee State Library and Archives",
+    "title": "Grohse manuscript collection",
+    "locator": "Manuscript microfilm guide; William Paul Grohse papers",
+    "url": "https://sharetngov.tnsosfiles.com.s3.amazonaws.com/tsla/history/manuscripts/mguide06.htm",
+    "regions": [
+      "Tennessee",
+      "Hancock County",
+      "Newman's Ridge"
+    ],
+    "event_ce": null,
+    "observation": "Finding aid describes genealogical materials relating to local families.",
+    "limitation": "Compiled family information is not automatically contemporary evidence.",
+    "next_action": "Inspect collection scope and original source citations; request relevant historical items.",
+    "review": "finding_aid",
+    "acquisition": "not_acquired",
+    "individual_parentage_established": false
+  },
+  {
+    "id": "A013",
+    "kind": "community_history",
+    "institution": "Vardy Community History Museum",
+    "title": "Windows on the Past",
+    "locator": "DruAnna Williams Overbay, 2005, resource description",
+    "url": "https://vardymuseum.org/resource/overbay-2005/",
+    "regions": [
+      "Tennessee",
+      "Vardy"
+    ],
+    "event_ce": null,
+    "observation": "Community resource describes oral histories, church and school life.",
+    "limitation": "Oral history is valuable but does not establish a continuous ancient pedigree.",
+    "next_action": "Review historical accounts with community context and permission where needed.",
+    "review": "public_summary",
+    "acquisition": "not_acquired",
+    "individual_parentage_established": false
+  },
+  {
+    "id": "A014",
+    "kind": "study_lead",
+    "institution": "Ethnic Studies Review",
+    "title": "DNA Evidence for a Colonial Jewish Settlement in Appalachia",
+    "locator": "2019, vol. 42 issue 1, p. 95; abstract",
+    "url": "https://online.ucpress.edu/esr/article-abstract/42/1/95/34249/DNA-Evidence-for-a-Colonial-Jewish-Settlement-in?redirectedFrom=fulltext",
+    "regions": [
+      "Appalachia",
+      "Cumberland Gap"
+    ],
+    "event_ce": null,
+    "observation": "The authors propose colonial Jewish settlement based on a regional genetic database.",
+    "limitation": "Abstract only; sampling, markers, inference and replication unassessed; publication year is not an event date.",
+    "next_action": "Obtain full methods and independent critique; do not infer descent from named ancient people.",
+    "review": "abstract_only",
+    "acquisition": "not_acquired",
+    "individual_parentage_established": false
+  }
+]
